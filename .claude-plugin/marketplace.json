@@ -1,0 +1,14 @@
+{
+  "name": "claude-project-builder",
+  "owner": {
+    "name": "Enzo Andrade Terra",
+    "email": "enzoterra18@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "project-builder",
+      "source": "./",
+      "description": "Conduz um software da ideia ao código executável: analista de ideias, escritor de plano, devs seniores (backend, banco, frontend) e analista de infra."
+    }
+  ]
+}
