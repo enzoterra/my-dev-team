@@ -52,7 +52,7 @@ recomenda quando você não souber.
 - **🧭 Entende a ideia antes de codar.** A descoberta não é um formulário: o analista reformula o que
   entendeu para confirmar, investiga o *porquê* por trás do pedido (a necessidade real, não só a
   solução imaginada), lida com respostas vagas ou contraditórias e calibra a linguagem ao seu nível
-  técnico.
+  técnico. E ainda oferece **ideias novas** para completar mais ainda seu projeto. 
 - **📐 Proporcionalidade (right-sizing).** Nem todo projeto é corporativo. Ele detecta o **porte**
   (enxuto / padrão / robusto) e dimensiona tudo: um protótipo pessoal não carrega Docker, CI nem nove
   documentos — só o que faz sentido. Sempre com um **mínimo inegociável** (sem segredos no código,
@@ -91,7 +91,7 @@ permite aos subagentes (que começam sem contexto) e a sessões futuras retomare
 
 | Papel | Tipo | O que faz |
 |-------|------|-----------|
-| `analista-de-ideias` | skill | Brainstorming interativo: necessidade real, porte, usuários, dados, segurança, infra, design. Confirma o entendimento e recomenda quando você não sabe. |
+| `analista-de-ideias` | skill | Brainstorming interativo: necessidade real, porte, usuários, dados, segurança, infra, design, inovações. Confirma o entendimento e recomenda quando você não sabe. |
 | `escritor-de-plano` | skill | Plano de implementação dimensionado ao porte: objetivos, requisitos (F/NF), arquitetura e stack (versões pesquisadas), banco, sprints, user stories, testes, segurança e operação. |
 | `dev-backend` | subagente | API, regras de negócio, authn/authz e segurança rota a rota, testes. |
 | `dev-banco-de-dados` | subagente | Schema, migrações, índices e seed de demonstração. |
@@ -152,7 +152,7 @@ git clone https://github.com/enzoterra/claude-project-builder
 
 ## 👤 Autor
 
-**Enzo Andrade Terra** · enzo.terra@ufms.br
+**Enzo Andrade Terra** · enzoterra18@gmail.com
 
 ## Licença
 
