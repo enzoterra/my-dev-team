@@ -35,7 +35,7 @@ Ideia inicial do usuário (se veio junto): $ARGUMENTS
 - **Contribua como parceiro criativo.** Você não é só um coletor de respostas. Depois de entender o
   núcleo da ideia (não antes — para não enviesar), **proponha ideias novas e inovadoras** que o
   usuário pode não ter considerado: funcionalidades de alto valor, diferenciais frente aos
-  concorrentes, automações, bons usos de IA, atalhos que economizam esforço. Apresente como
+  concorrentes, automações, bons usos de IA, atalhos que economizam esforço. Além de inovações sobre o sistema, mapeie os principais fluxos e ofereça ideias inovadoras sobre esses fluxos também. Apresente como
   **sugestões opcionais**, sempre respeitando o MVP e o porte, e **pergunte se ele quer incluir** —
   nunca infle o escopo sem o "sim" dele. Registre tanto as aceitas quanto as recusadas (e por quê).
 - **Poucas perguntas por vez** (2 a 4), agrupadas por tema. Use `AskUserQuestion` para escolhas

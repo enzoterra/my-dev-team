@@ -141,6 +141,8 @@ agents/
 
 (ou aponte para a URL: `/plugin marketplace add https://github.com/enzoterra/claude-project-builder`)
 
+**Importante:** Se os comandos desse plugin não aparecerem no Claude Code Desktop App após a instalação, pode ser necessário encerrar o Claude (inclusive pelo ícone da bandeja do sistema, no Windows) e iniciar novamente.
+
 **Clonando localmente** — útil para inspecionar ou ajustar antes:
 
 ```
