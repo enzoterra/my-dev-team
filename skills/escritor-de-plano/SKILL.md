@@ -55,8 +55,9 @@ Use os modelos em `${CLAUDE_PLUGIN_ROOT}/skills/escritor-de-plano/templates/` co
 - **`04-banco-de-dados.md`** — modelo lógico e físico, entidades, atributos, relações,
   índices, estratégia de migrações, dados sensíveis e como são protegidos.
 - **`05-sprints.md`** — roadmap dividido em sprints. Cada sprint: objetivo, tarefas, critérios de
-  aceite e qual papel executa. **Inclua sempre** uma **sprint de segurança** (executando o plano de
-  `08-seguranca.md`) e tarefas de **validação de rotas e fluxos** contra as user stories. Sequencie
+  aceite e qual papel executa. **Inclua sempre** uma **sprint de segurança** (executada pelo
+  `analista-de-seguranca`, materializando o plano de `08-seguranca.md` e auditando o código já
+  entregue) e tarefas de **validação de rotas e fluxos** contra as user stories. Sequencie
   respeitando dependências (infra → banco → backend → frontend). Defina aqui a **Definição de Pronto
   (DoD)** transversal: testes verdes + cobertura mínima, segurança testada, zero vulnerabilidade alta,
   sem segredos no código, observabilidade e documentação atualizadas, `PROGRESSO.md` atualizado.

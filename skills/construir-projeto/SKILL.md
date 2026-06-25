@@ -55,7 +55,10 @@ completo em `docs/projeto/` (plano, requisitos, arquitetura, banco, sprints, use
 **Adapte a delegação ao perfil do projeto** (de `00-descoberta.md`):
 - **Enxuto**: não monte a frota inteira. Você (ou um único dev) pode implementar direto, dispensando
   o `analista-de-infra` e consolidando papéis. Sem Docker/CI se não agregar. Foco em algo que roda.
-- **Padrão/robusto**: delegue aos subagentes especialistas como abaixo.
+  A segurança fica no **mínimo inegociável**; só acione o `analista-de-seguranca` se o app mexer com
+  algo sensível (pagamento, PII, saúde, login).
+- **Padrão/robusto**: delegue aos subagentes especialistas como abaixo, **incluindo o
+  `analista-de-seguranca`** na sprint de segurança (e, no robusto, em revisões recorrentes).
 
 Siga `docs/projeto/05-sprints.md`. **Antes de iniciar a implementação**, se o `PROGRESSO.md` ainda
 não listar as sprints, inicialize-o (formato na seção 8 de `padroes.md`) com **todas as sprints e o
@@ -69,6 +72,9 @@ dependências. Padrão recomendado (perfis padrão/robusto):
 2. **`dev-banco-de-dados`** — modelo físico, migrações, índices e **seed de demonstração**.
 3. **`dev-backend`** — API/regras de negócio com segurança em cada rota, testes.
 4. **`dev-frontend`** — telas responsivas e acessíveis, integração com a API, testes.
+5. **`analista-de-seguranca`** — na **sprint de segurança**: audita o código de backend e frontend
+   contra todas as vulnerabilidades da stack (pesquisando as ameaças atuais) e conduz a correção até
+   não restar falha alta/crítica. Acione-o **depois** que houver código a auditar.
 
 Ao chamar cada subagente, passe um prompt que: aponte os arquivos de `docs/projeto/` que ele deve
 ler, nomeie a **sprint e o passo a partir do qual continuar** (o primeiro `[ ]` da sprint, lido do
@@ -78,7 +84,8 @@ frontend) e em paralelo só quando forem independentes. Depois de cada subagente
 `PROGRESSO.md` para saber o que já foi feito antes de despachar o próximo.
 
 Inclua sempre, conforme o roadmap:
-- uma **sprint de segurança** (revisão de authz rota a rota, segredos, OWASP, deps);
+- uma **sprint de segurança** conduzida pelo `analista-de-seguranca` (auditoria de backend+frontend,
+  authz rota a rota, segredos, OWASP, deps), encerrada só sem falha alta/crítica em aberto;
 - **validação de rotas e fluxos** contra as user stories.
 
 ### Fase 4 — Validação e entrega

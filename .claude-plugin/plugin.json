@@ -2,7 +2,7 @@
   "name": "project-builder",
   "displayName": "Construtor de Projetos",
   "version": "0.1.0",
-  "description": "Pipeline de skills e subagentes que conduz um software do brainstorming ao código executável: analista de ideias, escritor de plano, devs backend/banco/frontend e analista de infra — todos seniores, com segurança em todas as camadas e ambiente local com seed demo.",
+  "description": "Pipeline de skills e subagentes que conduz um software do brainstorming ao código executável: analista de ideias, escritor de plano, devs backend/banco/frontend, analista de infra e analista de segurança — todos seniores, com auditoria de vulnerabilidades, segurança em todas as camadas e ambiente local com seed demo.",
   "author": {
     "name": "Enzo Andrade Terra",
     "email": "enzoterra18@gmail.com"

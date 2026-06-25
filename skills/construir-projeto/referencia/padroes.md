@@ -52,8 +52,11 @@ a sua camada:
 - **Dependências**: sem vulnerabilidades conhecidas (audit/scan); fixar versões; SBOM quando aplicável.
 - **Logs**: registrar eventos de segurança sem vazar PII/segredos.
 
-A **sprint de segurança** consolida: pentest interno leve, revisão de authz rota a rota,
-revisão de segredos, varredura de dependências e checagem do OWASP Top 10.
+A **sprint de segurança** é conduzida pelo **`analista-de-seguranca`** (proporcional ao perfil):
+auditoria adversária do código de backend e frontend contra todas as vulnerabilidades da stack —
+pesquisando as ameaças/CVEs atuais — pentest interno leve, revisão de authz rota a rota, revisão de
+segredos, varredura de dependências e checagem do OWASP Top 10. Encerra **só** quando não há falha
+alta/crítica em aberto.
 
 ## 2. Versões modernas, estáveis e seguras
 
@@ -62,11 +65,17 @@ revisão de segredos, varredura de dependências e checagem do OWASP Top 10.
 - Preferir versões LTS/estáveis; evitar versões EOL ou com CVEs abertos relevantes.
 - Fixar versões (lockfiles) para builds reproduzíveis.
 
-## 3. Responsividade e acessibilidade (frontend)
+## 3. UI moderna, responsiva e acessível (frontend)
 
+- **Visual moderno, limpo e bonito**: design system/tokens (espaçamento e tipografia consistentes,
+  paleta enxuta com bom contraste), respiro/alinhamento, componentes coerentes e polimento (estados
+  de hover/foco/disabled, transições sutis). Proporcional ao porte — limpo sempre, sem excesso, mas ainda com riqueza de detalhes, como títulos, subtítulos, ícones, etc.
 - Mobile-first e responsivo em breakpoints comuns (telefone, tablet, desktop).
 - Acessibilidade: HTML semântico, navegação por teclado, contraste adequado, labels/ARIA,
   metas WCAG 2.1 AA.
+- **Validação de entrada no cliente (UX)**: checagens básicas de sanidade com feedback inline —
+  máximo de filtro nunca menor que o mínimo, sem negativos onde não cabe, datas/faixas coerentes,
+  obrigatórios e formatos. É UX, não segurança: o backend continua sendo a fonte da verdade.
 - Estados de carregamento, vazio e erro tratados em toda tela.
 
 ## 4. Ambiente local com seed demo (obrigatório quando há Docker/produção)

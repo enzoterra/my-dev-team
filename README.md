@@ -11,7 +11,8 @@
 
 <p align="center">
   <code>analista de ideias</code> · <code>escritor de plano</code> · <code>dev backend</code> ·
-  <code>dev banco</code> · <code>dev frontend</code> · <code>analista de infra</code>
+  <code>dev banco</code> · <code>dev frontend</code> · <code>analista de infra</code> ·
+  <code>analista de segurança</code>
 </p>
 
 ---
@@ -59,7 +60,9 @@ recomenda quando você não souber.
   entrada validada, funciona, tem "como rodar").
 - **🛡️ Segurança e testes por design.** Em projetos de produção, segurança e testabilidade são
   **projetadas desde o início** (modelo de ameaças, OWASP, authn/authz anti-IDOR, pirâmide de testes,
-  gates de CI) — não viram uma sprint jogada no fim.
+  gates de CI) — não viram uma sprint jogada no fim. E um **analista de segurança dedicado** audita o
+  código de backend e frontend contra as ameaças atuais, conduzindo a correção até zerar falhas
+  altas/críticas.
 - **🔄 Retomável entre sessões.** O progresso é um checkpoint vivo: status por sprint e passos
   concluídos, escritos a cada etapa. Feche o terminal hoje, continue amanhã noutra máquina — nada se
   perde.
@@ -73,8 +76,8 @@ recomenda quando você não souber.
 O orquestrador `construir-projeto` conduz quatro fases, delegando a cada especialista:
 
 ```
-  💡 Descoberta  →  📝 Planejamento  →  🏗️ Implementação (por sprints)  →  ✅ Validação
-   (entender)        (documentar)         (infra → banco → backend → frontend)   (rodar e conferir)
+  💡 Descoberta  →  📝 Planejamento  →  🏗️ Implementação (por sprints)            →  ✅ Validação
+   (entender)        (documentar)         (infra → banco → backend → frontend → segurança)   (rodar e conferir)
 ```
 
 O estado **não vive na conversa** — vive em arquivos `docs/projeto/` do seu repositório. É isso que
@@ -95,8 +98,9 @@ permite aos subagentes (que começam sem contexto) e a sessões futuras retomare
 | `escritor-de-plano` | skill | Plano de implementação dimensionado ao porte: objetivos, requisitos (F/NF), arquitetura e stack (versões pesquisadas), banco, sprints, user stories, testes, segurança e operação. |
 | `dev-backend` | subagente | API, regras de negócio, authn/authz e segurança rota a rota, testes. |
 | `dev-banco-de-dados` | subagente | Schema, migrações, índices e seed de demonstração. |
-| `dev-frontend` | subagente | UI responsiva e acessível, integração com a API, testes. |
+| `dev-frontend` | subagente | UI moderna, limpa e responsiva, acessível, com validação de entradas, integração com a API e testes. |
 | `analista-de-infra` | subagente | Esqueleto, Docker/compose, config por env, CI e o caminho "como rodar". |
+| `analista-de-seguranca` | subagente | Auditoria adversária de backend e frontend contra todas as vulnerabilidades da stack (pesquisando ameaças atuais), conduzindo a correção até zerar falhas altas/críticas. |
 | `construir-projeto` | skill (orquestrador) | Conduz todas as fases, dimensiona ao porte e delega aos especialistas. |
 
 Todos atuam como **seniores na linguagem e framework que você pedir**.
@@ -123,6 +127,7 @@ skills/
   escritor-de-plano/   # planejamento + templates/
 agents/
   dev-backend.md   dev-banco-de-dados.md   dev-frontend.md   analista-de-infra.md
+  analista-de-seguranca.md
 ```
 
 ## 📦 Instalação (detalhes)
