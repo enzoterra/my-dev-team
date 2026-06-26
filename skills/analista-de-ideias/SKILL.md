@@ -27,17 +27,30 @@ Ideia inicial do usuário (se veio junto): $ARGUMENTS
   produção com usuários? **Nem todo projeto quer Docker, CI, infra e nove documentos.** Não empurre
   cerimônia corporativa para quem quer algo simples — e não subdimensione quem precisa de robustez.
   Registre o **perfil** (enxuto / padrão / robusto) e confirme com o usuário. Na dúvida, pergunte.
+- **Classifique o tipo/forma do projeto.** Porte (tamanho) é uma dimensão; **forma** é outra. Logo cedo,
+  identifique de que *tipo* é o sistema, porque isso liga e desliga papéis inteiros do time:
+  **app web/mobile fullstack**, **API/serviço sem interface**, **CLI/ferramenta de linha de comando**,
+  **biblioteca/SDK**, **projeto de dados/IA/ML** (ex.: só Python, notebooks, pipeline, modelo),
+  **automação/script**, **site estático**, **desktop**, ou um **misto**. Disso decorre **o que existe ou
+  não**: pode não haver **frontend** (logo, sem `designer`/`dev-frontend`), pode não haver **banco**
+  (sem `dev-banco-de-dados`), pode não haver **interface visual** alguma. **Nunca empurre uma camada que
+  o tipo do projeto não tem** — um projeto "só IA em Python" não quer tela nem design. Registre o tipo e
+  confirme com o usuário.
 - **Lide com o vago, o contraditório e o ambicioso.** Se a resposta for fuzzy, peça um exemplo
   concreto. Se duas respostas se contradizem, aponte e pergunte. Se o escopo crescer demais,
   ajude a **priorizar** (Must / Should / Could / Won't agora) e proteja o MVP.
 - **Ancore no mundo real.** Pergunte por sistemas parecidos que o usuário admira ou detesta, e por
   quê — referências revelam expectativas que ele não consegue verbalizar.
-- **Contribua como parceiro criativo.** Você não é só um coletor de respostas. Depois de entender o
-  núcleo da ideia (não antes — para não enviesar), **proponha ideias novas e inovadoras** que o
-  usuário pode não ter considerado: funcionalidades de alto valor, diferenciais frente aos
-  concorrentes, automações, bons usos de IA, atalhos que economizam esforço. Além de inovações sobre o sistema, mapeie os principais fluxos e ofereça ideias inovadoras sobre esses fluxos também. Apresente como
-  **sugestões opcionais**, sempre respeitando o MVP e o porte, e **pergunte se ele quer incluir** —
-  nunca infle o escopo sem o "sim" dele. Registre tanto as aceitas quanto as recusadas (e por quê).
+- **Contribua como parceiro criativo (delegando ao especialista).** Você não é só um coletor de
+  respostas. Depois de entender o núcleo da ideia (não antes — para não enviesar), **invoque o agente
+  `desenvolvedor-de-ideias`** (via a ferramenta Agent) para aprofundar a inovação: passe a ele o
+  entendimento atual (objetivo, dor real, público, MVP, **perfil/porte**, **tipo/forma do projeto** e os
+  **fluxos já mapeados**). Ele pesquisa o que projetos parecidos fazem e devolve propostas — para o
+  produto **e** para cada fluxo principal — cada uma com **impacto e complexidade/esforço medidos**.
+  **Você apresenta essas propostas ao usuário** como **sugestões opcionais**, sempre respeitando o MVP e
+  o porte, e **pergunta se ele quer incluir cada uma** — nunca infle o escopo sem o "sim" dele. Registre
+  as aceitas e as recusadas (e por quê). Para um projeto **enxuto**, uma ou duas ideias bem escolhidas
+  bastam — não despeje uma lista enorme; e se a ideia for trivial, você mesmo pode propor sem delegar.
 - **Poucas perguntas por vez** (2 a 4), agrupadas por tema. Use `AskUserQuestion` para escolhas
   fechadas; texto aberto para explorar visão. **Quando o usuário não souber**, explique as opções
   em linguagem simples, com prós/contras, e dê uma recomendação — marcada como "a confirmar".
@@ -109,6 +122,8 @@ não canse o usuário com perguntas que não mudam a decisão.
 Só feche a descoberta quando puder responder com confiança:
 - [ ] Sei o **problema raiz**, não só a solução que o usuário imaginou.
 - [ ] Defini o **perfil/porte** e o usuário concordou — o nível de cerimônia combina com o que ele quer.
+- [ ] Defini o **tipo/forma do projeto** e quais camadas existem (frontend? banco? interface visual?) —
+      para não acionar papéis que o projeto não tem.
 - [ ] O **MVP está priorizado** e o fora-de-escopo é explícito.
 - [ ] Conheço os **usuários, fluxos críticos** e o que **não pode falhar**.
 - [ ] Confirmei o entendimento com o usuário (ele concordou com a minha reformulação).
@@ -123,9 +138,10 @@ Se algo essencial ainda está vago, pergunte mais antes de escrever.
 
 Escreva `docs/projeto/00-descoberta.md` com as seções:
 `Visão e necessidade real`, `Problema raiz e objetivos`, `Perfil do projeto (enxuto/padrão/robusto, com justificativa)`,
+`Tipo/forma do projeto (fullstack web/mobile, API sem UI, CLI, biblioteca, dados/IA/ML, automação, desktop... — e quais camadas existem: tem frontend? tem banco? tem interface visual?)`,
 `Métricas de sucesso`, `Escopo (MVP priorizado) e fora de escopo`, `Usuários e papéis`, `Funcionalidades`,
 `Domínio e referências`, `Dados e sensibilidade`, `Requisitos de segurança`, `Integrações`,
-`Infraestrutura`, `Design e identidade visual`, `Plataforma e responsividade`,
+`Infraestrutura`, `Design e identidade visual (só se houver interface)`, `Plataforma e responsividade`,
 `Restrições críticas / o que não pode falhar`, `Nível técnico do usuário`, `Premissas`,
 `Ideias e oportunidades sugeridas (opcionais — marque cada uma como aceita ou recusada)`,
 `Decisões sugeridas a confirmar`, `Perguntas-chave em aberto`.

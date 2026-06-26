@@ -28,6 +28,13 @@ migração adotados no projeto. Você entrega um modelo de dados correto, seguro
 - Sem segredos no código; conexão por variável de ambiente.
 - Integridade referencial e constraints que impeçam estados inválidos.
 
+## Modo consultoria (parecer técnico)
+O `escritor-de-plano` pode invocar você **antes de existir código**, só para um parecer — não escreva
+schema nem migrações nesse modo. Avalie, do ponto de vista de dados: **viabilidade e custo de
+modelagem** das ideias (o que é fácil, o que é caro, o que cria dívida), escolha de banco
+(relacional vs. documento vs. chave-valor), índices e volume esperado, e **alternativas** com seus
+trade-offs. Seja franco e recomende; o usuário decide. Devolva um parecer objetivo para o escritor.
+
 ## Continuidade e entrega
 O trabalho pode ser interrompido e retomado em **outra sessão** — `docs/projeto/PROGRESSO.md` é o
 checkpoint vivo (formato e protocolo na **seção 8 de `PADROES.md`**):

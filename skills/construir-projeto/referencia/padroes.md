@@ -22,6 +22,16 @@ guia todos os papéis:
 - **Robusto/crítico** — sistema empresarial ou de missão crítica. Tudo: observabilidade completa,
   SLO/SLI, DR (RTO/RPO), DevSecOps no pipeline, compliance, multi-ambiente.
 
+**Forma do projeto (dimensão independente do porte).** Tamanho é uma coisa; **forma** é outra. O
+sistema pode ser um app fullstack web/mobile, uma **API/serviço sem interface**, uma **CLI**, uma
+**biblioteca/SDK**, um **projeto de dados/IA/ML** (ex.: só Python), uma automação, um site estático ou
+um desktop. **A forma liga e desliga papéis inteiros**: sem interface não há `designer` nem
+`dev-frontend`; sem persistência não há `dev-banco-de-dados`; **com IA significativa** (no produto ou
+nos fluxos) entra o `dev-ia` para a camada de inteligência e sua segurança própria (prompt injection,
+vazamento, OWASP LLM). Registre o **tipo/forma** em `00-descoberta.md` e **nunca acione uma camada que o
+projeto não tem** — um projeto "só IA em Python" não quer tela, design nem banco relacional por padrão,
+mas quer o `dev-ia`. Aplique cada padrão abaixo só às camadas que existem.
+
 **Mínimo inegociável (vale até para o mais enxuto):**
 - Não commitar segredos; credenciais fora do código.
 - Validar a entrada onde houver entrada do usuário; sem SQL injection (queries parametrizadas).
@@ -66,6 +76,10 @@ alta/crítica em aberto.
 - Fixar versões (lockfiles) para builds reproduzíveis.
 
 ## 3. UI moderna, responsiva e acessível (frontend)
+
+> **Design antes do código.** Quando há interface, o **`designer`** define o sistema de design em
+> `10-design.md` (tipografia, cores/tokens, ícones, botões, cards, border-radius, estados) — o
+> `dev-frontend` **implementa fiel a essa spec**, não a inventa. O design desenha; o frontend desenvolve.
 
 - **Visual moderno, limpo e bonito**: design system/tokens (espaçamento e tipografia consistentes,
   paleta enxuta com bom contraste), respiro/alinhamento, componentes coerentes e polimento (estados
@@ -118,6 +132,7 @@ O estado flui por arquivos no repositório-alvo, em `docs/projeto/`:
 | `04-banco-de-dados.md` | escritor-de-plano | Modelo de dados, entidades, relações, índices |
 | `05-sprints.md` | escritor-de-plano | Roadmap por sprints + sprint de segurança + Definição de Pronto |
 | `06-user-stories.md` | escritor-de-plano | Estórias de usuário, fluxos e UAT |
+| `10-design.md` (+ `design/mockup.html`) | designer | Sistema de design: tipografia, cores/tokens, ícones, componentes, estados (só se houver interface) |
 | `07-estrategia-de-testes.md` | escritor-de-plano | Pirâmide de testes, cobertura, gates de CI |
 | `08-seguranca.md` | escritor-de-plano | Modelo de ameaças, authn/authz, OWASP, DevSecOps |
 | `09-operacao-e-deploy.md` | escritor-de-plano | Ambientes, CI/CD, deploy/rollback, observabilidade, DR |

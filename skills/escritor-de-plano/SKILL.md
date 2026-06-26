@@ -20,6 +20,25 @@ implementação acionável, ancorado em práticas modernas de mercado.
    e biblioteca que pretende usar, e práticas recomendadas correntes. Nunca fixe versões de memória.
    Prefira LTS/estável, sem CVEs relevantes abertos.
 
+## Consulte os especialistas antes de escrever (parecer técnico)
+
+Você não decide sozinho o que é viável. **Antes de fechar o plano**, invoque (via a ferramenta Agent,
+em **modo consultoria**) os especialistas cujas camadas o projeto tem — passando a descoberta e a
+pergunta concreta — para entender **o que precisa ser construído, quais ideias passam e quais não, e
+quais são as boas soluções e alternativas**:
+
+- **`dev-backend`** — viabilidade de domínio/API, autenticação, integrações, esforço.
+- **`dev-banco-de-dados`** — modelagem, escolha de banco, custo dos dados (se houver persistência).
+- **`dev-frontend`** + **`designer`** — viabilidade e esforço de UI/UX e direção visual (se houver interface).
+- **`dev-ia`** — se IA ajuda mesmo o caso, abordagem (prompt/RAG/fine-tune/modelo próprio), custo,
+  latência e riscos (alucinação, injeção, privacidade) — quando há IA nos fluxos ou no produto.
+- **`analista-de-infra`** — o que o porte exige de fato, hospedagem/deploy, custo operacional.
+
+**Acione só os papéis que o tipo/forma do projeto tem** (veja abaixo) — não consulte frontend/design
+num projeto sem UI. Sintetize os pareceres e **leve ao usuário as opções e recomendações com seus
+trade-offs (impacto × esforço)**; deixe-o escolher antes de gravar a decisão no plano. O plano reflete a
+decisão do usuário informada pelos especialistas, não a sua preferência isolada.
+
 ## Escolha de stack
 
 - Se o usuário definiu a stack, use-a (e pesquise as versões atuais dela).
@@ -41,6 +60,22 @@ mais qualidade — cerimônia desproporcional é defeito.
 
 Na dúvida entre dois perfis, prefira o mais leve e **pergunte ao usuário** antes de inflar o plano.
 Os documentos abaixo são o teto; produza só os que o perfil justifica.
+
+## Dimensione também ao tipo/forma do projeto
+
+Além do porte, leia o **Tipo/forma do projeto** em `00-descoberta.md` e **não planeje camadas que não
+existem**. O conjunto de documentos e seções acompanha a forma do sistema:
+
+- **Sem interface** (API/serviço, CLI, biblioteca/SDK, dados/IA/ML, automação): **não** escreva seções
+  de frontend, responsividade, design ou `10-design.md`; foque em contratos, domínio, dados/pipeline,
+  CLI/uso, e empacotamento/distribuição conforme o caso.
+- **Sem persistência**: dispense `04-banco-de-dados.md`.
+- **Projeto de dados/IA/ML**: troque "telas" por **pipeline de dados, features, treino/avaliação,
+  versionamento de modelo/dados, reprodutibilidade e métricas do modelo**; user stories viram casos de
+  uso/experimentos.
+- **Com interface**: inclua o design — veja `10-design.md` abaixo.
+
+Adapte os títulos dos documentos à realidade do projeto; a numeração é um guia, não uma obrigação.
 
 ## Documentos a produzir (em `docs/projeto/`, conforme o perfil)
 
@@ -74,6 +109,12 @@ Use os modelos em `${CLAUDE_PLUGIN_ROOT}/skills/escritor-de-plano/templates/` co
   **checklist de go-live**.
 - **`PADROES.md`** — adapte os padrões transversais ao projeto (stack, comandos reais, política de
   segurança, exigência de seed demo e de ambiente local). É o que os subagentes leem.
+
+> **`10-design.md` (+ `design/mockup.html`)** — o **sistema de design** (tipografia, cores/tokens,
+> ícones, botões, cards, border-radius, estados). **Você não escreve este documento**: ele é do agente
+> **`designer`**, produzido **antes** do frontend, quando há interface. No planejamento você apenas o
+> **consulta** (modo consultoria) para alinhar a direção visual e o esforço; deixe a spec completa para
+> ele. Em projeto **sem interface**, este artefato não existe.
 
 ## Regras
 - Tudo rastreável: requisitos → sprints → user stories.

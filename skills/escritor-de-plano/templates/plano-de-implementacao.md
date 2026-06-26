@@ -5,6 +5,10 @@
 > **Proporcionalidade primeiro:** dimensione ao perfil do projeto. Projeto **enxuto** usa só um
 > `01-plano.md` leve (sem os docs 07/08/09 nem infra/CI/DR). **Padrão/robusto** usam o conjunto
 > abaixo na medida do caso. Não produza seção que o porte não justifica.
+> **Forma do projeto:** adapte também ao tipo do sistema. Sem interface (API, CLI, biblioteca,
+> dados/IA/ML), **omita** as seções de frontend/UI/responsividade e o design; sem persistência, omita o
+> banco. Para projeto de dados/IA, troque "telas" por pipeline/treino/avaliação/reprodutibilidade e
+> métricas do modelo. Adapte os títulos à realidade — a numeração é guia, não obrigação.
 > Princípio que atravessa todo o plano (quando o porte pede): **segurança, testabilidade e
 > operabilidade são projetadas desde o início — não viram sprint no fim.**
 

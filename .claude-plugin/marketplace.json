@@ -8,7 +8,7 @@
     {
       "name": "project-builder",
       "source": "./",
-      "description": "Conduz um software da ideia ao código executável: analista de ideias, escritor de plano, devs seniores (backend, banco, frontend), analista de infra e analista de segurança."
+      "description": "Conduz qualquer software (fullstack, API, CLI, biblioteca, dados/IA) da ideia ao código executável: analista e desenvolvedor de ideias, escritor de plano, designer, devs seniores (backend, banco, frontend, IA), analista de infra e analista de segurança."
     }
   ]
 }
