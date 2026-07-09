@@ -31,8 +31,8 @@ Each language lives on its **own branch** — pick the one you want and install 
 
 | Edition | Branch | What you get |
 |---------|--------|--------------|
-| 🇧🇷 Portuguese (original) | [`main`](https://github.com/enzoterra/claude-project-builder/tree/main) | Everything in Portuguese |
-| 🇺🇸 **English only (you are here)** | [`en-us`](https://github.com/enzoterra/claude-project-builder/tree/en-us) | Everything in English |
+| 🟢 Portuguese (original) | [`main`](https://github.com/enzoterra/claude-project-builder/tree/main) | Everything in Portuguese |
+| 🔴 **English only (you are here)** | [`en-us`](https://github.com/enzoterra/claude-project-builder/tree/en-us) | Everything in English |
 | 🌍 Multilingual | [`multi`](https://github.com/enzoterra/claude-project-builder/tree/multi) | Write in **any** language; Claude works and replies in it |
 
 ## ⚡ Quick start
