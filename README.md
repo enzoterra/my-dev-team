@@ -30,6 +30,16 @@ files in your repository, and **resumable in another session**.
 > Built both for real use and as a portfolio piece: it demonstrates multi-agent orchestration, prompt
 > engineering, and modern software engineering practices.
 
+## 🌐 Editions
+
+Each language lives on its **own branch** — pick the one you want and install it:
+
+| Edition | Branch | What you get |
+|---------|--------|--------------|
+| 🇧🇷 Portuguese (original) | [`main`](https://github.com/enzoterra/claude-project-builder/tree/main) | Everything in Portuguese |
+| 🇺🇸 English only | [`en-us`](https://github.com/enzoterra/claude-project-builder/tree/en-us) | Everything in English |
+| 🌍 **Multilingual (you are here)** | [`multi`](https://github.com/enzoterra/claude-project-builder/tree/multi) | Write in **any** language; Claude works and replies in it |
+
 ## ⚡ Quick start
 
 **1. Install** (in Claude Code, inside any project):
@@ -124,9 +134,22 @@ base to maintain), but that's not the language you get back:
 - **It's recorded, so it survives.** The project language is stored in `00-discovery.md` and `PROGRESS.md`,
   so subagents (which start with no context) and future sessions keep producing work in the same language.
 
-> Prefer a single-language plugin? Each language lives on its **own branch** — pick the one you want and
-> install it. This `multi` branch is the "write in any language" edition; there's also an English-only
-> edition on the `en-us` branch.
+### Keeping the language locked in
+
+Because the skills and agents are written in English but must produce output in **your** language, there's a
+known risk: a model reading English instructions can **drift back to English** over a long, multi-step
+build — especially in the subagents, which start cold. This edition hardens against that with two
+reinforcements baked into **every** role:
+
+- **🔝 Language directive first (hoisting).** Each skill and agent opens with a _"read this first"_ banner
+  that states the output-language contract **before** the role description — so it takes priority over the
+  English instructions that follow, instead of being buried below them.
+- **✅ Self-check before returning.** Every role **re-reads its own output before handing back** and fixes
+  anything that slipped into English; the orchestrator re-verifies at **each subagent hand-off and at the
+  very end** of the build, where drift is most likely to creep in.
+
+They don't make drift impossible, but they make it markedly less likely — narrowing the small fidelity gap
+between this edition and a native single-language one (see [Editions](#-editions)).
 
 ## 🧠 How it works
 
