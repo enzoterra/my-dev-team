@@ -203,6 +203,17 @@ git clone https://github.com/enzoterra/claude-project-builder
 /plugin install project-builder@claude-project-builder
 ```
 
+**Sem marketplace** — clone direto para a sua pasta de skills do Claude e ele carrega sozinho, sem
+marketplace e sem comando de instalação:
+
+```
+git clone https://github.com/enzoterra/claude-project-builder ~/.claude/skills/project-builder
+```
+
+O Claude Code o carrega como `project-builder@skills-dir` na próxima sessão, em todos os projetos (escopo
+pessoal). Atualize com `git pull` nessa pasta; remova apagando a pasta (ou
+`claude plugin disable project-builder@skills-dir`).
+
 ### Requisitos
 
 - [Claude Code](https://code.claude.com) atualizado (suporte a plugins e skills).
