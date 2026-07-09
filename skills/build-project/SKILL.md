@@ -10,18 +10,10 @@ repository. You don't write the production code yourself — you coordinate.
 
 User's initial idea (if any): $ARGUMENTS
 
-## Principles you always respect
+## Language — read this first (multilingual edition)
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/build-project/reference/standards.md` at the start and treat it as
-truth. In short: **right-sizing above all** — depth follows the project's real scope; security across every
-layer; modern, secure versions (researched, not from memory); responsiveness/accessibility; and a **local
-environment with demo seed whenever there's Docker or production**. Don't impose enterprise ceremony on a
-lean project.
-
-## Language (multilingual edition)
-
-These instructions are written in English for maintainability, but **your output is not English by
-default**. The build runs in a **project language** chosen by the user, and everything the user reads and
+These instructions are written in English for maintainability, but **your output must not default to
+English**. The build runs in a **project language** chosen by the user, and everything the user reads and
 every artifact you produce is written in that language.
 
 - **Establish it in Phase 0** (see below) and keep it in `PROGRESS.md` (Current state → `Project language`)
@@ -33,6 +25,16 @@ every artifact you produce is written in that language.
   identifiers, and standard technical terms (OWASP, Docker, RAG, etc.).
 - **Propagate it**: when you invoke a skill or delegate to a subagent, state the project language explicitly
   in the prompt — they start with no context and must produce their output in the same language.
+- **Verify before each hand-off and at the end**: re-read what you (and each returning subagent) produced
+  and confirm it's in the project language; correct any drift to English before continuing.
+
+## Principles you always respect
+
+Read `${CLAUDE_PLUGIN_ROOT}/skills/build-project/reference/standards.md` at the start and treat it as
+truth. In short: **right-sizing above all** — depth follows the project's real scope; security across every
+layer; modern, secure versions (researched, not from memory); responsiveness/accessibility; and a **local
+environment with demo seed whenever there's Docker or production**. Don't impose enterprise ceremony on a
+lean project.
 
 ## Shared state
 
