@@ -225,4 +225,8 @@ Update it with `git pull` in that folder; remove it by deleting the folder (or
 
 ## License
 
-[MIT](LICENSE)
+[GNU AGPL-3.0-only](LICENSE) © 2026 Enzo Andrade Terra.
+
+You're free to use, study, share, and modify this plugin. If you distribute it — or run a modified version
+as a network service — the derivative must stay open source under the same license and keep the original
+attribution.
