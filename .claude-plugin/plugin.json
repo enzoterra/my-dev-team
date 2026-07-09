@@ -1,8 +1,8 @@
 {
   "name": "project-builder",
-  "displayName": "Construtor de Projetos",
+  "displayName": "Project Builder",
   "version": "1.0.0",
-  "description": "Pipeline de skills e subagentes que conduz qualquer projeto de software (fullstack, API, CLI, biblioteca, dados/IA) do brainstorming ao código executável: analista e desenvolvedor de ideias, escritor de plano, designer, devs backend/banco/frontend/IA, analista de infra e analista de segurança — todos seniores, com inovação proposta por impacto/esforço, design antes do código, engenharia de IA (prompts/RAG/evals/guardrails) quando aplicável, auditoria de vulnerabilidades, segurança em todas as camadas e ambiente local com seed demo.",
+  "description": "A pipeline of skills and subagents that carries any software project (fullstack, API, CLI, library, data/AI) from brainstorming to runnable code: idea analyst and idea developer, plan writer, designer, backend/database/frontend/AI devs, infra analyst and security analyst — all senior, with innovation ranked by impact/effort, design before code, AI engineering (prompts/RAG/evals/guardrails) when applicable, vulnerability auditing, security across every layer, and a local environment with demo seed.",
   "author": {
     "name": "Enzo Andrade Terra",
     "email": "enzoterra18@gmail.com"
@@ -11,16 +11,16 @@
   "license": "MIT",
   "keywords": [
     "scaffolding",
-    "planejamento",
-    "arquitetura",
+    "planning",
+    "architecture",
     "design",
     "ux",
-    "seguranca",
+    "security",
     "docker",
     "fullstack",
     "cli",
-    "ia",
-    "inovacao",
-    "pt-br"
+    "ai",
+    "innovation",
+    "en-us"
   ]
 }

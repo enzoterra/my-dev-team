@@ -1,6 +1,6 @@
-# Configurações locais do Claude Code (específicas da máquina)
+# Local Claude Code settings (machine-specific)
 .claude/settings.local.json
 
-# Sistema operacional
+# Operating system
 .DS_Store
 Thumbs.db
