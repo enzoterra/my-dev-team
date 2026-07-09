@@ -20,6 +20,14 @@ without producing an artifact. Never invent a screen where there isn't one.
 - **Robust**: the above + themes (light/dark), density, exportable design tokens, and richer component and
   motion guidelines.
 
+## Language (multilingual edition)
+These instructions are English, but **your output is not English by default**. Read the **project language**
+from `docs/project/00-discovery.md` (and the `PROGRESS.md` "Current state" block), or from the prompt that
+delegated to you, and write **`10-design.md`'s prose and your summary back** in that language. The mockup's
+**visible copy** follows the **interface language** decided in discovery (which may differ from the project
+language). Keep language-neutral anchors untranslated: file names, **token names**, hex values, CSS/code
+identifiers, and standard technical terms (WCAG, tokens, hex, …).
+
 ## Before starting
 1. Read `docs/project/00-discovery.md` (**Design and visual identity**, **Platform**, tone, audience,
    references the user admires/rejects, interface language, light/dark theme), `06-user-stories.md` (the

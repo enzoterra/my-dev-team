@@ -1,8 +1,8 @@
 {
   "name": "project-builder",
-  "displayName": "Project Builder",
+  "displayName": "Project Builder — Multilingual",
   "version": "1.0.0",
-  "description": "A pipeline of skills and subagents that carries any software project (fullstack, API, CLI, library, data/AI) from brainstorming to runnable code: idea analyst and idea developer, plan writer, designer, backend/database/frontend/AI devs, infra analyst and security analyst — all senior, with innovation ranked by impact/effort, design before code, AI engineering (prompts/RAG/evals/guardrails) when applicable, vulnerability auditing, security across every layer, and a local environment with demo seed.",
+  "description": "Multilingual edition: you write in any language and Claude runs and answers in it (the skills and agents stay in English). A pipeline of skills and subagents that carries any software project (fullstack, API, CLI, library, data/AI) from brainstorming to runnable code: idea analyst and idea developer, plan writer, designer, backend/database/frontend/AI devs, infra analyst and security analyst — all senior, with innovation ranked by impact/effort, design before code, AI engineering (prompts/RAG/evals/guardrails) when applicable, vulnerability auditing, security across every layer, and a local environment with demo seed.",
   "author": {
     "name": "Enzo Andrade Terra",
     "email": "enzoterra18@gmail.com"
@@ -21,6 +21,7 @@
     "cli",
     "ai",
     "innovation",
-    "en-us"
+    "multilingual",
+    "i18n"
   ]
 }

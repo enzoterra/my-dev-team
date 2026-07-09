@@ -2,6 +2,9 @@
 
 > Template. Copy the relevant sections into the `01..09` files in `docs/project/`.
 > Delete the instructions between `<...>` and the comments starting with `>`.
+> **Language:** this template is in English, but write the actual documents in the **project language**
+> recorded in `00-discovery.md` — headings included. Keep only language-neutral anchors untranslated (file
+> names, IDs like FR-01/NFR-01, status markers, code identifiers, and standard technical terms).
 > **Right-sizing first:** size it to the project profile. A **lean** project uses only a light
 > `01-plan.md` (without docs 07/08/09 or infra/CI/DR). **Standard/robust** use the set below to the
 > extent the case needs. Don't produce a section the scope doesn't justify.

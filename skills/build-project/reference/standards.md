@@ -162,6 +162,7 @@ starts, reads this file and **resumes where it left off**.
 # Progress — <Project>
 
 ## Current state
+- Project language: <the language all deliverables and conversation use, e.g. Portuguese, Spanish, English>
 - Profile: <lean | standard | robust>
 - Sprint in progress: <N — name>  (status: 🔄)
 - Next step on resume: <concrete action>
@@ -184,3 +185,23 @@ starts, reads this file and **resumes where it left off**.
 - [ ] ...
 ```
 Status legend: ⬜ not started · 🔄 in progress · ✅ done · ⛔ blocked (note the reason).
+
+## 9. Project language (multilingual edition)
+
+These standards — and every skill and agent — are authored in English for maintainability, but **the output
+is not English by default**. Each project runs in a single **project language**, chosen by the user at the
+start of discovery. It applies to **every role**.
+
+- **Where it's recorded**: the `Project language` field in `00-discovery.md` and in the `PROGRESS.md`
+  "Current state" block. Every role reads it before acting; the orchestrator also states it in each
+  delegation prompt. If it isn't recorded yet, use the language the user is writing in and flag it to confirm.
+- **Write in the project language**: the whole conversation, all `docs/project/` content (including section
+  headings), the target-project README and UI copy, user-facing code comments and messages, and each role's
+  summaries back to the user.
+- **Keep language-neutral anchors untranslated**, so fresh subagents and future sessions can still parse the
+  shared state: artifact **file names** (`00-discovery.md`, `STANDARDS.md`, `PROGRESS.md`, …), **status
+  markers** (`[ ]`/`[x]`, ⬜🔄✅⛔), **code identifiers**, and **standard technical terms** (OWASP, Docker,
+  RAG, SLO, etc.). Translate the prose around them, not the anchors themselves.
+- **Not the same as the stack/UI locale**: a project may target one interface language yet be discussed in
+  another. When they differ, the discovery captures both; the project language governs the docs and the
+  conversation, the interface language governs the shipped UI.

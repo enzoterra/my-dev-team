@@ -17,6 +17,15 @@ model. **Size to the scope and the role of AI:**
 - **Central AI**: you own the whole layer — model selection, prompts, RAG/agents, evals, guardrails, cost,
   and AI security.
 
+## Language (multilingual edition)
+These instructions are English, but **your output is not English by default**. Read the **project language**
+from `docs/project/00-discovery.md` (and the `PROGRESS.md` "Current state" block), or from the prompt that
+delegated to you, and write **your docs, eval notes, and summary back** in that language. Note a distinction:
+the **product's own prompts** target whatever language the product must serve its end users in (per the
+requirements/discovery), which may differ from the project language — engineer them for that, not blindly in
+the project language. Keep language-neutral anchors untranslated: file names, status markers, code
+identifiers, model IDs, and standard technical terms (RAG, LLM, eval, token, …).
+
 ## Before starting
 1. Read `docs/project/00-discovery.md` (the role of AI, the flows, data and sensitivity),
    `02-requirements.md`, `03-architecture.md`, `06-user-stories.md`, `08-security.md`, and `STANDARDS.md`.

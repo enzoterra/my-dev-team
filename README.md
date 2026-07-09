@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <b>🌍 Multilingual edition.</b> Write in <b>any language</b> — Claude confirms which language the project
+  should use, then works and replies in it. The skills and agents themselves stay in English.
+</p>
+
+<p align="center">
   <code>idea analyst</code> · <code>idea developer</code> · <code>plan writer</code> ·
   <code>designer</code> · <code>backend dev</code> · <code>database dev</code> · <code>frontend dev</code> ·
   <code>AI dev</code> · <code>infra analyst</code> · <code>security analyst</code>
@@ -19,8 +24,8 @@
 
 You describe an idea. The plugin talks with you to **truly understand it**, writes an **implementation
 plan** sized to the scope of the project, and then **builds the system** — with tests, security across
-every layer, and a clear "how to run" path. Everything in English, recorded in files in your repository,
-and **resumable in another session**.
+every layer, and a clear "how to run" path. In **the language you choose** (it asks up front), recorded in
+files in your repository, and **resumable in another session**.
 
 > Built both for real use and as a portfolio piece: it demonstrates multi-agent orchestration, prompt
 > engineering, and modern software engineering practices.
@@ -39,6 +44,11 @@ and **resumable in another session**.
 ```
 /build-project an app for the waiting queue at my clinic
 ```
+
+> **Write in whatever language you like** — `/build-project um app para a fila do meu consultório` works
+> just as well. Claude detects it, **confirms which language the project should use** (conversation and all
+> written deliverables), and works in it from there. Everything it produces — discovery, plan, docs, UI
+> copy — comes out in that language.
 
 That's it. The orchestrator takes over from there and runs the phases, **pausing for your approval at
 the end of each one**. You don't need to know about stacks, infra, or architecture — it asks what it
@@ -100,6 +110,24 @@ the client who approves the decisions that matter.
 > a production product there are more checkpoints. You're bothered where your opinion changes the outcome —
 > no more than that.
 
+## 🌍 Working in your language
+
+This is the **multilingual edition**. The plugin's skills and agents are authored in **English** (one code
+base to maintain), but that's not the language you get back:
+
+- **You write in any language.** Claude picks up the language you're using from your very first message.
+- **It confirms the _project language_ up front.** At the start it asks which language the project should
+  use — for the conversation **and** for every written deliverable — defaulting to the one you wrote in.
+- **Everything user-facing comes out in that language:** the discovery, the plan, all `docs/project/` files,
+  UI copy, comments, and each specialist's summary. Only language-neutral anchors stay put — file names,
+  status markers, code identifiers, and standard technical terms (OWASP, Docker, RAG…).
+- **It's recorded, so it survives.** The project language is stored in `00-discovery.md` and `PROGRESS.md`,
+  so subagents (which start with no context) and future sessions keep producing work in the same language.
+
+> Prefer a single-language plugin? Each language lives on its **own branch** — pick the one you want and
+> install it. This `multi` branch is the "write in any language" edition; there's also an English-only
+> edition on the `en-us` branch.
+
 ## 🧠 How it works
 
 The `build-project` orchestrator runs four phases, delegating to each specialist:
@@ -118,7 +146,7 @@ what lets subagents (which start with no context) and future sessions resume the
 
 | File                                       | What it holds                                                                                                                        |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| `00-discovery.md`                          | The understood idea: real need, profile, users, constraints                                                                          |
+| `00-discovery.md`                          | The understood idea: **project language**, real need, profile, users, constraints                                                   |
 | `01-plan.md` … `09-operations-and-deploy.md` | Full plan (per scope and shape): requirements, architecture, database, sprints, user stories, tests, security, operations           |
 | `10-design.md` (+ `design/mockup.html`)    | Design system, when there's an interface: typography, colors/tokens, icons, components, states                                       |
 | `STANDARDS.md`                             | The cross-cutting standards adapted to the project                                                                                    |

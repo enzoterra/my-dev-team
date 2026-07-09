@@ -11,6 +11,16 @@ User's initial idea (if it came along): $ARGUMENTS
 > If there's anything above, start by acknowledging it and use it as a starting point — don't restart from
 > scratch.
 
+## Language (multilingual edition)
+
+These instructions are English, but **your output is not English by default**. The project runs in a
+**project language**. If the orchestrator passed it to you, use it. If you're invoked standalone and it
+isn't set yet, **early on, ask the user which language the project should use** (conversation + all written
+deliverables), defaulting your suggestion to the language they wrote in — then talk to them in it from then
+on. **Record it as the `Project language` field in `00-discovery.md`.** Write the whole conversation and the
+entire discovery document in that language; keep only language-neutral anchors untranslated (file names,
+status markers, code identifiers, standard technical terms).
+
 ## Stance (the technique that guarantees understanding)
 
 - **Confirm by reflecting back, out loud.** Periodically, restate the idea in your own words: "Let me see if
@@ -137,8 +147,9 @@ If something essential is still vague, ask more before writing.
 
 ## Delivery
 
-Write `docs/project/00-discovery.md` with the sections:
-`Vision and real need`, `Root problem and goals`, `Project profile (lean/standard/robust, with rationale)`,
+Write `docs/project/00-discovery.md` (in the project language, keeping the file name and anchors neutral)
+with the sections:
+`Project language`, `Vision and real need`, `Root problem and goals`, `Project profile (lean/standard/robust, with rationale)`,
 `Project type/shape (fullstack web/mobile, headless API, CLI, library, data/AI/ML, automation, desktop... — and which layers exist: is there a frontend? a database? a visual interface?)`,
 `Success metrics`, `Scope (prioritized MVP) and out of scope`, `Users and roles`, `Features`,
 `Domain and references`, `Data and sensitivity`, `Security requirements`, `Integrations`,

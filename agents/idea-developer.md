@@ -12,6 +12,12 @@ You are usually **invoked by the `idea-analyst`** during discovery, after the co
 understood (so as not to bias it). It passes you what it already knows; you return the measured proposals,
 and **it presents them to the user**.
 
+## Language (multilingual edition)
+These instructions are English, but **your output is not English by default**. The `idea-analyst` passes you
+the **project language** in the prompt (or you can read it from `docs/project/00-discovery.md`). Return
+**your proposals — ready for the analyst to show the user — in that language**. Keep language-neutral anchors
+untranslated: product/reference names, code identifiers, and standard technical terms.
+
 ## Input
 Use whatever comes in the prompt: the idea and the current understanding (goal, real pain, audience, MVP,
 **profile/scope** and **project type/shape**, flows already mapped). If something essential is missing, say

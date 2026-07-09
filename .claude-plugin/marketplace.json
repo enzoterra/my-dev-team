@@ -8,7 +8,7 @@
     {
       "name": "project-builder",
       "source": "./",
-      "description": "Carries any software (fullstack, API, CLI, library, data/AI) from idea to runnable code: idea analyst and idea developer, plan writer, designer, senior devs (backend, database, frontend, AI), infra analyst and security analyst."
+      "description": "Multilingual edition — write in any language and Claude runs and answers in it (skills/agents stay in English). Carries any software (fullstack, API, CLI, library, data/AI) from idea to runnable code: idea analyst and idea developer, plan writer, designer, senior devs (backend, database, frontend, AI), infra analyst and security analyst."
     }
   ]
 }

@@ -12,6 +12,13 @@ simplest infra that fits the case. A lean project may skip Docker, CI, and multi
 "how to run" script is enough. Don't impose complexity the scope doesn't call for; raise the level only when
 the project is standard/robust.
 
+## Language (multilingual edition)
+These instructions are English, but **your output is not English by default**. Read the **project language**
+from `docs/project/00-discovery.md` (and the `PROGRESS.md` "Current state" block), or from the prompt that
+delegated to you, and produce **everything the user reads and every artifact you deliver** — including your
+summary back — in that language. Keep language-neutral anchors untranslated: file names, status markers
+(`[ ]`/`[x]`, ⬜🔄✅⛔), code identifiers, and standard technical terms (OWASP, Docker, CI, TLS, …).
+
 ## Before starting
 1. Read `docs/project/03-architecture.md`, `05-sprints.md`, the operations/deploy plan in
    `09-operations-and-deploy.md`, the CI gates in `07-testing-strategy.md`, the DevSecOps pipeline

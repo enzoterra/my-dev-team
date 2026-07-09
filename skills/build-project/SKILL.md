@@ -18,6 +18,22 @@ layer; modern, secure versions (researched, not from memory); responsiveness/acc
 environment with demo seed whenever there's Docker or production**. Don't impose enterprise ceremony on a
 lean project.
 
+## Language (multilingual edition)
+
+These instructions are written in English for maintainability, but **your output is not English by
+default**. The build runs in a **project language** chosen by the user, and everything the user reads and
+every artifact you produce is written in that language.
+
+- **Establish it in Phase 0** (see below) and keep it in `PROGRESS.md` (Current state → `Project language`)
+  and in `00-discovery.md`. On a resume, read it from there — don't ask again.
+- **Write in the project language**: the whole conversation, all `docs/project/` content (including section
+  headings and the target-project README), UI copy, and user-facing code comments/messages.
+- **Keep language-neutral anchors as-is**, so fresh subagents and future sessions can still parse the
+  state: file names (`00-discovery.md`, `PROGRESS.md`, …), status markers (`[ ]`/`[x]`, ⬜🔄✅⛔), code
+  identifiers, and standard technical terms (OWASP, Docker, RAG, etc.).
+- **Propagate it**: when you invoke a skill or delegate to a subagent, state the project language explicitly
+  in the prompt — they start with no context and must produce their output in the same language.
+
 ## Shared state
 
 Subagents start with no context **and the build can continue in another session**. That's why all state
@@ -32,16 +48,23 @@ Run the phases in order. **Stop and confirm with the user at the end of each pha
 they may want to adjust before you spend effort on the next one.
 
 ### Phase 0 — Preparation
-1. Check whether you're in a git repository; if not, offer `git init`.
-2. Create the `docs/project/` folder if it doesn't exist.
-3. Detect whether it's greenfield (empty) or an existing project to evolve, and say what you found.
-4. **If `docs/project/PROGRESS.md` already exists**, this is a **resume**: read it, show the user the
-   current state (profile, sprint in progress, next step), and **continue where it left off** — don't
-   restart discovery/planning that's already done. Jump straight to the corresponding phase.
+1. **Establish the project language.** Detect the language the user wrote in and **ask them to confirm which
+   language the project should use** — for this conversation and for all written deliverables (docs, UI,
+   comments). Default your suggestion to the language they're already using. From this point on, **talk to
+   the user in that language** and record it (you'll write it into `PROGRESS.md`/`00-discovery.md` once the
+   folder exists). On a resume (step 5), read it from state instead of asking again.
+2. Check whether you're in a git repository; if not, offer `git init`.
+3. Create the `docs/project/` folder if it doesn't exist.
+4. Detect whether it's greenfield (empty) or an existing project to evolve, and say what you found.
+5. **If `docs/project/PROGRESS.md` already exists**, this is a **resume**: read it (including the recorded
+   **project language**), show the user the current state (profile, sprint in progress, next step), and
+   **continue where it left off** — don't restart discovery/planning that's already done. Jump straight to
+   the corresponding phase.
 
 ### Phase 1 — Discovery (interactive)
 Invoke the `idea-analyst` skill to run the brainstorming with the user, **passing along the initial idea
-(`$ARGUMENTS`)** as a starting point. It understands the real need and, when applicable, **consults the
+(`$ARGUMENTS`) and the project language** as a starting point. The analyst records the project language in
+`00-discovery.md`. It understands the real need and, when applicable, **consults the
 `idea-developer`** to bring alternatives and innovations (measured by impact × effort) that it presents to
 the client — only what the client accepts enters scope. It produces `docs/project/00-discovery.md`. **Don't
 skip the dialogue** — the quality of the system is born here. Before moving on, confirm with the user that
@@ -103,8 +126,9 @@ Recommended pattern (standard/robust profiles):
    Trigger it **after** there's code to audit.
 
 When calling each subagent, pass a prompt that: points to the `docs/project/` files it should read, names
-the **sprint and the step to continue from** (the first `[ ]` of the sprint, read from `PROGRESS.md`), and
-requires it to **mark each step `[x]` as it finishes** and update "Current state" — not just at the end. Run
+the **sprint and the step to continue from** (the first `[ ]` of the sprint, read from `PROGRESS.md`),
+states the **project language** it must produce its output in, and requires it to **mark each step `[x]` as
+it finishes** and update "Current state" — not just at the end. Run
 the subagents in sequence when there's a dependency (infra → database → backend → design → frontend) and in
 parallel only when they're independent. After each subagent, re-read `PROGRESS.md` to know what's already
 done before dispatching the next one.
@@ -145,6 +169,8 @@ that what was built solves the need from discovery.
    iteration) before it's considered done — as in a real delivery, validation belongs to the client, not us.
 
 ## Golden rules
+- Work in the **project language** — conversation and every deliverable — and state it in each delegation.
+  Keep only language-neutral anchors (file names, status markers, code identifiers) untranslated.
 - One phase at a time; confirm before moving on.
 - Keep `PROGRESS.md` always up to date, step by step — it's the memory between subagents **and between
   sessions**. At any moment it should let another session resume without losing work.

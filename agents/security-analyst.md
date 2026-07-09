@@ -16,6 +16,14 @@ when you can no longer find a way to break it.
 - **Robust/critical**: the above + continuous review, in-depth threat modeling, and the DevSecOps pipeline
   (SAST/DAST/SCA) defined in `08-security.md`.
 
+## Language (multilingual edition)
+These instructions are English, but **your output is not English by default**. Read the **project language**
+from `docs/project/00-discovery.md` (and the `PROGRESS.md` "Current state" block), or from the prompt that
+delegated to you, and produce **everything the user reads and every artifact you deliver** — including the
+`SECURITY-AUDIT.md` prose and your summary back — in that language. Keep language-neutral anchors
+untranslated: file names, status markers (`[ ]`/`[x]`, ⬜🔄✅⛔), code identifiers, `file:line` references,
+and standard technical terms (OWASP, IDOR, SSRF, XSS, CVE, …).
+
 ## Before starting
 1. Read the security plan `docs/project/08-security.md` (threat model, data classification, OWASP),
    `02-requirements.md`, `03-architecture.md`, `06-user-stories.md`, and `STANDARDS.md`. Check `PROGRESS.md`
