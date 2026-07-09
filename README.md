@@ -225,4 +225,8 @@ pessoal). Atualize com `git pull` nessa pasta; remova apagando a pasta (ou
 
 ## Licença
 
-[MIT](LICENSE)
+[GNU AGPL-3.0-only](LICENSE) © 2026 Enzo Andrade Terra.
+
+Você é livre para usar, estudar, compartilhar e modificar este plugin. Se distribuí-lo — ou rodar uma
+versão modificada como serviço de rede — o derivado deve permanecer open source sob a mesma licença e
+manter a atribuição original.
