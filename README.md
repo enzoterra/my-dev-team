@@ -25,6 +25,16 @@ and **resumable in another session**.
 > Built both for real use and as a portfolio piece: it demonstrates multi-agent orchestration, prompt
 > engineering, and modern software engineering practices.
 
+## 🌐 Editions
+
+Each language lives on its **own branch** — pick the one you want and install it:
+
+| Edition | Branch | What you get |
+|---------|--------|--------------|
+| 🇧🇷 Portuguese (original) | [`main`](https://github.com/enzoterra/claude-project-builder/tree/main) | Everything in Portuguese |
+| 🇺🇸 **English only (you are here)** | [`en-us`](https://github.com/enzoterra/claude-project-builder/tree/en-us) | Everything in English |
+| 🌍 Multilingual | [`multi`](https://github.com/enzoterra/claude-project-builder/tree/multi) | Write in **any** language; Claude works and replies in it |
+
 ## ⚡ Quick start
 
 **1. Install** (in Claude Code, inside any project):
