@@ -2,11 +2,11 @@
   <img src="logo.png" width="150" alt="Construtor de Projetos — uma lâmpada, da ideia ao código">
 </p>
 
-<h1 align="center">Construtor de Projetos</h1>
+<h1 align="center">My Dev Team</h1>
 
 <p align="center">
   <em>Um plugin do Claude Code que conduz um software <b>da ideia ao código executável</b>,<br>
-  através de um time de papéis seniores — sem cerimônia a mais nem segurança a menos.</em>
+  através de um time de agentes — sem cerimônia a mais nem segurança a menos.</em>
 </p>
 
 <p align="center">
@@ -188,14 +188,14 @@ agents/
 /plugin install project-builder@claude-project-builder
 ```
 
-(ou aponte para a URL: `/plugin marketplace add https://github.com/enzoterra/claude-project-builder`)
+(ou aponte para a URL: `/plugin marketplace add https://github.com/enzoterra/my-dev-team`)
 
 **Importante:** Se os comandos desse plugin não aparecerem no Claude Code Desktop App após a instalação, pode ser necessário encerrar o Claude (inclusive pelo ícone da bandeja do sistema, no Windows) e iniciar novamente.
 
 **Clonando localmente** — útil para inspecionar ou ajustar antes:
 
 ```
-git clone https://github.com/enzoterra/claude-project-builder
+git clone https://github.com/enzoterra/my-dev-team
 ```
 
 ```
@@ -207,7 +207,7 @@ git clone https://github.com/enzoterra/claude-project-builder
 marketplace e sem comando de instalação:
 
 ```
-git clone https://github.com/enzoterra/claude-project-builder ~/.claude/skills/project-builder
+git clone https://github.com/enzoterra/my-dev-team ~/.claude/skills/project-builder
 ```
 
 O Claude Code o carrega como `project-builder@skills-dir` na próxima sessão, em todos os projetos (escopo
