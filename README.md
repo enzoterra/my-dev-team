@@ -2,7 +2,7 @@
   <img src="logo.png" width="150" alt="Project Builder — a lightbulb, from idea to code">
 </p>
 
-<h1 align="center">Project Builder</h1>
+<h1 align="center">My Dev Team</h1>
 
 <p align="center">
   <em>A Claude Code plugin that carries a piece of software <b>from idea to runnable code</b>,<br>
@@ -36,9 +36,9 @@ Each language lives on its **own branch** — pick the one you want and install 
 
 | Edition | Branch | What you get |
 |---------|--------|--------------|
-| 🟢 Portuguese (original) | [`main`](https://github.com/enzoterra/claude-project-builder/tree/main) | Everything in Portuguese |
-| 🔴 English only | [`en-us`](https://github.com/enzoterra/claude-project-builder/tree/en-us) | Everything in English |
-| 🌍 **Multilingual (you are here)** | [`multi`](https://github.com/enzoterra/claude-project-builder/tree/multi) | Write in **any** language; Claude works and replies in it |
+| 🟢 Portuguese (original) | [`main`](https://github.com/enzoterra/my-dev-team/tree/main) | Everything in Portuguese |
+| 🔴 English only | [`en-us`](https://github.com/enzoterra/my-dev-team/tree/en-us) | Everything in English |
+| 🌍 **Multilingual (you are here)** | [`multi`](https://github.com/enzoterra/my-dev-team/tree/multi) | Write in **any** language; Claude works and replies in it |
 
 ## ⚡ Quick start
 
@@ -228,7 +228,7 @@ agents/
 /plugin install project-builder@claude-project-builder
 ```
 
-(or point at the URL: `/plugin marketplace add https://github.com/enzoterra/claude-project-builder`)
+(or point at the URL: `/plugin marketplace add https://github.com/enzoterra/my-dev-team`)
 
 **Important:** If this plugin's commands don't show up in the Claude Code Desktop App after installation,
 you may need to quit Claude entirely (including from the system tray icon on Windows) and start it again.
@@ -236,7 +236,7 @@ you may need to quit Claude entirely (including from the system tray icon on Win
 **Cloning locally** — useful to inspect or tweak beforehand:
 
 ```
-git clone https://github.com/enzoterra/claude-project-builder
+git clone https://github.com/enzoterra/my-dev-team
 ```
 
 ```
@@ -248,7 +248,7 @@ git clone https://github.com/enzoterra/claude-project-builder
 marketplace and no install command:
 
 ```
-git clone -b multi https://github.com/enzoterra/claude-project-builder ~/.claude/skills/project-builder
+git clone -b multi https://github.com/enzoterra/my-dev-team ~/.claude/skills/project-builder
 ```
 
 Claude Code loads it as `project-builder@skills-dir` on the next session, in every project (personal scope).
