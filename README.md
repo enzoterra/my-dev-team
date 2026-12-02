@@ -31,9 +31,9 @@ Cada idioma vive em sua **própria branch** — escolha a que quiser e instale:
 
 | Edição | Branch | O que você recebe |
 |--------|--------|-------------------|
-| 🟢 **Português (original — você está aqui)** | [`main`](https://github.com/enzoterra/claude-project-builder/tree/main) | Tudo em português |
-| 🔴 Somente inglês | [`en-us`](https://github.com/enzoterra/claude-project-builder/tree/en-us) | Tudo em inglês |
-| 🌍 Multilíngue | [`multi`](https://github.com/enzoterra/claude-project-builder/tree/multi) | Escreva em **qualquer** idioma; o Claude trabalha e responde nele |
+| 🟢 **Português (original — você está aqui)** | [`main`](https://github.com/enzoterra/my-dev-team/tree/main) | Tudo em português |
+| 🔴 Somente inglês | [`en-us`](https://github.com/enzoterra/my-dev-team/tree/en-us) | Tudo em inglês |
+| 🌍 Multilíngue | [`multi`](https://github.com/enzoterra/my-dev-team/tree/multi) | Escreva em **qualquer** idioma; o Claude trabalha e responde nele |
 
 ## ⚡ Início rápido
 
